@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Libre+Franklin:wght@800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --paper:#F6F0E6;
+  --ink:#17130E;
+  --orange:#E86A2E;
+  --teal:#1E7A6E;
+  --purple:#6B4A9E;
+  --yellow:#F2C230;
+  --brick:#C93A2E;
+  --line:rgba(23,19,14,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Newsreader","Lora",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.font-display{font-family:"Libre Franklin","Archivo",sans-serif}
+.font-archivo{font-family:"Archivo",sans-serif}
+.font-body{font-family:"Newsreader","Lora",Georgia,serif}
+.lede{font-size:19px;line-height:1.72}
+@media(min-width:768px){.lede{font-size:21px;line-height:1.7}}
+.body-copy{font-size:17px;line-height:1.75}
+@media(min-width:768px){.body-copy{font-size:18.5px;line-height:1.75}}
+.dropcap::first-letter{font-family:"Libre Franklin","Archivo",sans-serif;font-weight:900;font-size:4.4em;line-height:.78;float:left;padding:.08em .14em 0 0;color:var(--orange)}
+.eyebrow{font-family:"Archivo",sans-serif;font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.18em}
+.kicker{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:.18em;font-size:11px}
+@media(min-width:768px){.kicker{font-size:12px}}
+.rule{height:1px;background:var(--line)}
+.photo{width:100%;height:100%;object-fit:cover;display:block}
+.photo-top{object-position:50% 28%}
+.photo-mid{object-position:50% 42%}
+.no-overflow{overflow-wrap:anywhere;word-break:normal}
